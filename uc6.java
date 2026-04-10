@@ -14,7 +14,7 @@ public class HelloApp {
         for (String name : args) {
             nameBuilder.append(name).append(", ");
         }
-
+git 
         // Remove trailing ", "
         String names = nameBuilder.substring(0, nameBuilder.length() - 2);
 
